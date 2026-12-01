@@ -1,9 +1,9 @@
 class Flyk < Formula
   desc "All-in-one Hugging Face, PyPI & GitHub package manager and dev Swiss Army knife"
   homepage "https://github.com/DyausQ/flyk"
-  url "https://github.com/DyausQ/flyk/releases/download/v0.3.7/flyk-darwin-arm64"
+  url "https://github.com/DyausQ/flyk/releases/download/v0.3.8/flyk-darwin-arm64"
   sha256 ""
-  version "0.3.7"
+  version "0.3.8"
   license "MIT"
 
   def install
